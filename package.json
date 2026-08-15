@@ -1,0 +1,22 @@
+{
+  "name": "paired-rollout-verdict",
+  "version": "0.1.0",
+  "description": "Calls a winner between two prompt versions from logged runs with unequal coverage: refusals count as outcomes, accounts are the sampling unit, and request time decides the arm.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["ab-testing", "evaluation", "llm", "prompt", "rollout", "statistics"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/paired-rollout-verdict.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
